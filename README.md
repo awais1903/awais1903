@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://awaisportfolios.netlify.app/grapple-icon.png" width="110" alt="Grapple Bot" />
+<img src="https://awaisportfolios.netlify.app/profile/awais-sultan.jpg" width="150" alt="Awais Sultan" />
 
 # Awais Sultan
 
