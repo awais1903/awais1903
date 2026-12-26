@@ -1,83 +1,44 @@
-<div align="center">⚡ AWAIS SULTAN
+<div align="center">
 
-Building Ideas Into Intelligent Digital Experiences.
+<img src="https://awaisportfolios.netlify.app/grapple-icon.png" width="110" alt="Grapple Bot" />
 
-Developer | AI & Automation Enthusiast | Problem Solver
+# Awais Sultan
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Python+Developer+%F0%9F%90%8D;AI+%26+Automation+Enthusiast+%F0%9F%A4%96;Building+Smart+Digital+Tools+%E2%9A%A1;Turning+Ideas+Into+Reality+%F0%9F%9A%80" alt="Typing SVG" /><br/><img src="https://komarev.com/ghpvc/?username=awais1903&style=for-the-badge&color=00D9FF&label=PROFILE+VIEWS" />
-<a href="https://github.com/awais1903?tab=followers"><img src="https://img.shields.io/github/followers/awais1903?style=for-the-badge&color=blue&label=FOLLOWERS" /></a></div>
+**Web Developer & Problem Solver** · Pakistan
 
-👨‍💻 About Me
+BS Medical Laboratory Technology student. I build websites and games.
 
-Hey! I'm Awais, a developer passionate about technology, artificial intelligence, and automation.
+[![Portfolio](https://img.shields.io/badge/Portfolio-awaisportfolios.netlify.app-e63946?style=for-the-badge)](https://awaisportfolios.netlify.app/)
 
-I enjoy building digital products, experimenting with AI-powered tools, and turning complex ideas into practical solutions.
+</div>
 
-- 🚀 Building AI-powered applications and automation systems.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- ⚙️ Creating automated workflows with Python and GitHub Actions.
-- 🎬 Experimenting with video automation and FFmpeg.
-- 🌐 Building modern websites and useful digital tools.
-- 📚 Constantly learning, building, and improving.
+---
 
-«"Don't just use technology. Build something with it."»
+### Game
 
+| Project | What it is | Link |
+|---|---|---|
+| **Grapple Bot** | Landscape Android game — grapple, swing, climb | [Download APK](https://awaisportfolios.netlify.app/Grapple-Bot.apk) |
 
-⚔️ TECH ARSENAL
+### Websites
 
-<div align="center">💻 Programming Languages
+| Project | What it is | Live |
+|---|---|---|
+| **AwaisGames** | Free online games portal | [awaisgames.netlify.app](https://awaisgames.netlify.app) |
+| **LabWise** | Understand the science behind every lab test | [labwisemlt.netlify.app](https://labwisemlt.netlify.app) |
+| **AniMood** | Find anime by your mood | [animoodapp.netlify.app](https://animoodapp.netlify.app) |
+| **ToolsBazaar** | Everyday online tools | [toolsbazaar.netlify.app](https://toolsbazaar.netlify.app) |
+| **Pakistan Student Hub** | Resources for students in Pakistan | [pakistanstudenthub.netlify.app](https://pakistanstudenthub.netlify.app) |
+| **HisaabKitaab** | Simple hisaab kitaab (ledger) | [hisaabkitaab-pk.netlify.app](https://hisaabkitaab-pk.netlify.app) |
+| **MLTian Memories** | Memories of our MLT class | [mltianmemories.netlify.app](https://mltianmemories.netlify.app) |
+| **Mortgage Calculator** | Mortgage payment calculator | [mortagagecalculator777.netlify.app](https://mortagagecalculator777.netlify.app) |
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,js,html,css" height="55"/>
-</p>🧰 Frameworks & Libraries
+---
 
-<p>
-<img src="https://skillicons.dev/icons?i=opencv" height="55"/>
-</p>⚙️ Tools & Platforms
+<div align="center">
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,githubactions" height="55"/>
-</p>🚀 Currently Exploring
+`HTML` · `CSS` · `JavaScript` · `TypeScript` · `React` · `Python` · `GitHub Actions` · `Netlify`
 
-<p>
-<img src="https://img.shields.io/badge/Artificial_Intelligence-8A2BE2?style=for-the-badge&logo=ai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Automation-00D9FF?style=for-the-badge&logo= zapier&logoColor=black"/>
-<img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white"/>
-</p></div>
-
-🚀 Featured Projects
-
-<div align="center"><a href="https://awaisportfolios.netlify.app/">
-<img src="https://img.shields.io/badge/🌐_My_Portfolio-Visit_Website-00D9FF?style=for-the-badge" />
-</a><a href="https://labwisemlt.netlify.app/">
-<img src="https://img.shields.io/badge/🧪_LabWiseMLT-Explore_Project-8B5CF6?style=for-the-badge" />
-</a><a href="https://toolsbazaar.netlify.app/">
-<img src="https://img.shields.io/badge/⚡_ToolsBazaar-Explore_Tools-22C55E?style=for-the-badge" />
-</a><a href="https://github.com/awais1903/automationhuub-youtube-bot">
-<img src="https://img.shields.io/badge/🤖_AutomationHuub-YouTube_Automation-orange?style=for-the-badge" />
-</a></div>
-
-🐍 Contribution Journey
-
-<div align="center"><img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" /></div>
-
-🎯 My Developer Philosophy
-
-- Build more, scroll less.
-- Learn something new every day.
-- Automate repetitive tasks.
-- Focus on solving real problems.
-- Turn ambitious ideas into working projects.
-
-
-<div align="center">🤝 Let's Connect & Build Something Amazing!
-
-<a href="https://github.com/awais1903">
-<img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github" />
-</a><br/><br/>
-
-⭐ If you find my projects interesting, consider giving them a star!
-
-<br/>Designed with passion, powered by curiosity.
+**[awaisportfolios.netlify.app](https://awaisportfolios.netlify.app/)**
 
 </div>
